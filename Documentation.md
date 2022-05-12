@@ -71,3 +71,5 @@ Makes use of functional requirements, non-functional requirements, and policies.
 * NFR5: The application will be able to auto format the UI based on the screen size of the mobile device to provide ease of access and scalability.
 
 ## Trace-Ability Matrix
+
+![image](https://user-images.githubusercontent.com/69192962/168106869-fbb10d63-9f00-4844-b838-9f49325a6a7f.png)
