@@ -63,9 +63,9 @@ Makes use of functional requirements, non-functional requirements, and policies.
 ## Quality Requirements
 
 * NFR1: All signup information must be encrypted once entered on the signup screen to conform to a security excellence policy. 
-* 1.1 The database must store these encrypted values in each respective category.
+    * 1.1 The database must store these encrypted values in each respective category.
 * NFR2: The application must have a uniform flow of information such that the user can easily identify with to promote reliability. 
-* 2.1 All information provided to the user is meaningful and accurate such as dog names, ages, verifications, etc. 
+    * 2.1 All information provided to the user is meaningful and accurate such as dog names, ages, verifications, etc. 
 * NFR3: The application must be optimized well to increase performance and allow the user to use the application with few to no issues such as stalling or reaching parts of the application whereby the user cannot backtrack to the home page. 
 * NFR4: All information can be changed by a database administrator to promote maintainability and a dashboard will be implemented so that the data can be changed by an approved party to reflect accurate information.
 * NFR5: The application will be able to auto format the UI based on the screen size of the mobile device to provide ease of access and scalability.
