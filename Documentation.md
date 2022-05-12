@@ -23,7 +23,7 @@
 * FR3: Users should be able to change and update their information via settings
 * FR4: Users should be able to have chat functionality with the companies that own the dogs they swipe right on.
 * FR5: Companies should be able to swipe accept or decline on users that have swiped right on the dogs that belong to that company.
-    *5.1 Companies should be able to see all the information about that specific user.
+    * 5.1 Companies should be able to see all the information about that specific user.
 
 
 ## Service Contracts
