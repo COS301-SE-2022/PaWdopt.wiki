@@ -13,6 +13,9 @@
 
 ## Functional Requirements
 
+![UseCaseDiagram drawio](https://user-images.githubusercontent.com/69192962/168036266-461da0c5-9530-44ed-997b-e0e770397168.png)
+
+
 
 ## Service Contracts
 
