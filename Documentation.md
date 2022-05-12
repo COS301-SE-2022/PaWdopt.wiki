@@ -7,6 +7,8 @@
 
 ## User Characteristics
 - User Stories:
+![image](https://user-images.githubusercontent.com/100368346/168035616-a8c8c5b0-80ab-4df7-a108-03e077d8dfc4.png)
+
 
 ## Functional Requirements
 
