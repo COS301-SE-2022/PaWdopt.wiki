@@ -21,6 +21,9 @@
 
 ## Class Diagram
 
+![image](https://user-images.githubusercontent.com/100368346/168036702-cab65c2e-48da-43b5-8e27-6c9e731ba593.png)
+
+
 ## Quality Requirements
 
 ## Trace-Ability Matrix
