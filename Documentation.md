@@ -15,6 +15,15 @@
 
 ![UseCaseDiagram drawio](https://user-images.githubusercontent.com/69192962/168036266-461da0c5-9530-44ed-997b-e0e770397168.png)
 
+* FR1: Users must be able to Create an account, log in and be directed to the home page.
+    * 1.1 Users information must be validated and secured and a POPIA disclosure should be noted as the information is shared with companies and agencies.
+* FR2: Users must be able to swipe left or right on dogs based off their personal preference.
+    * 2.1 If a user swipes right on a dog their information along with the dogs information is sent to the company the dog belongs to, in order for the user to be accepted or not.
+    * 2.2 If a user swipes left on the dog then a new dog should appear for the user to swipe on.
+* FR3: Users should be able to change and update their information via settings
+* FR4: Users should be able to have chat functionality with the companies that own the dogs they swipe right on.
+* FR5: Companies should be able to swipe accept or decline on users that have swiped right on the dogs that belong to that company.
+    *5.1 Companies should be able to see all the information about that specific user.
 
 
 ## Service Contracts
