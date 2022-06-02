@@ -73,3 +73,5 @@ Makes use of functional requirements, non-functional requirements, and policies.
 ## Trace-Ability Matrix
 
 ![image](https://user-images.githubusercontent.com/69192962/168106869-fbb10d63-9f00-4844-b838-9f49325a6a7f.png)
+
+# Architecture Requirements Document
