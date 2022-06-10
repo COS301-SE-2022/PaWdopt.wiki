@@ -1,1 +1,1 @@
-[Under Constrction](https://github.com/COS301-SE-2022/PaWdopt/blob/develop/Docs/User_Manual.pdf)
+[Click here to view](https://github.com/COS301-SE-2022/PaWdopt/blob/develop/Docs/User_Manual.pdf)
