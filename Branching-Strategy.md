@@ -1,1 +1,1 @@
-Under Construction
+The Branching strategy chosen is the MonoRepo strategy. Each developer has their respective individual branch that they use to update the system and complete pull requests to merge their branch into the Master branch. The Master branch is called "Develop".
