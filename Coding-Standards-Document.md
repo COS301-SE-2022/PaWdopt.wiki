@@ -1,1 +1,0 @@
-[click here to view](https://github.com/COS301-SE-2022/PaWdopt/blob/develop/Docs/Coding%20Standards.pdf)
