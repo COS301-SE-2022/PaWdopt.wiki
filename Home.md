@@ -27,5 +27,15 @@ PaWdopt is a Tinder like application to connect potential people to dogs that ne
 [click here to view](https://github.com/COS301-SE-2022/PaWdopt/blob/develop/Docs/Coding%20Standards.pdf)
 ### Technical Installation Manual
 [click here to view](https://docs.google.com/document/d/1A8TNM8i8nxeN4GFXCgiQ68lEpD5bH9rGQtVWz9lQ0d4/edit?usp=sharing)
-
+## Documentation v4
+### SRS Document v4
+[click here to view](https://docs.google.com/document/d/10XAjMi-mKjLwVywhNSNoiWU5Tu8ITFjtIeZ0ATmzdRQ/edit?usp=sharing)
+### Architecture Document v2
+[click here to view](https://docs.google.com/document/d/18GEohBHeN4dLCIn87aZekuMKtlakaASZGyg97-RpYlo/edit?usp=sharing)
+### User Manual
+[click here to view](https://docs.google.com/document/d/1iyMiPOV17xNJfTTMMgY4LyUBkghIalR262nquOu5TCg/edit#heading=h.fdebqbg0xpkx)
+### Coding Standards Document
+[click here to view](https://github.com/COS301-SE-2022/PaWdopt/blob/develop/Docs/Coding%20Standards.pdf)
+### Technical Installation Manual
+[click here to view](https://docs.google.com/document/d/1A8TNM8i8nxeN4GFXCgiQ68lEpD5bH9rGQtVWz9lQ0d4/edit?usp=sharing)
 
