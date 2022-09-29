@@ -30,7 +30,7 @@ PaWdopt is a Tinder like application to connect potential people to dogs that ne
 ## Documentation v4
 ### SRS Document v4
 [click here to view](https://docs.google.com/document/d/10XAjMi-mKjLwVywhNSNoiWU5Tu8ITFjtIeZ0ATmzdRQ/edit?usp=sharing)
-### Architecture Document v2
+### Architecture Document v3
 [click here to view](https://docs.google.com/document/d/18GEohBHeN4dLCIn87aZekuMKtlakaASZGyg97-RpYlo/edit?usp=sharing)
 ### User Manual
 [click here to view](https://docs.google.com/document/d/1iyMiPOV17xNJfTTMMgY4LyUBkghIalR262nquOu5TCg/edit#heading=h.fdebqbg0xpkx)
